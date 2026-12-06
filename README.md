@@ -9,8 +9,8 @@ Weekly study planner for 8th-grade LGS students: diagnose weak subjects → plan
 | Hosted app (Vercel) | https://pusula-lgs-web-two.vercel.app/ (free server sleeps; first load up to ~1 min, refresh if an error appears) |
 | Backup deployment (Render) | https://pusula-lgs.onrender.com |
 | Colab notebook | https://colab.research.google.com/drive/1OPR2kmo4nk3byJkmDhI2MXSKBzbS10kl?usp=sharing |
-| Source code | <GITHUB_REPO_LINK — fill in> |
-| Recorded backup demo | <VIDEO_LINK — fill in> |
+| Source code | https://github.com/AlperGuler14/Pusula-LGS-Adaptif-Calisma-Kocu/blob/main/LGS_Web_Kaynak_Kodlari%20.zip |
+| Recorded backup demo | https://onedrive.live.com/?photosData=%2Fshare%2FEC0F41FEA13F71BA%21sf8602935e4c341708616b0f038e077ef%3Fithint%3Dvideo%26e%3D2VsPKR%26migratedtospo%3Dtrue&cid=EC0F41FEA13F71BA&redeem=aHR0cHM6Ly8xZHJ2Lm1zL3YvYy9lYzBmNDFmZWExM2Y3MWJhL0lRQTFLV0Q0dy1Sd1FZWVdzUEE0NEhmdkFXVmY2bGU3YnZ2ZkhKYWdDWHNjQlkwP2U9MlZzUEtS&view=8|
 
 ## Option A — Colab (recommended, no installation)
 1. Open the notebook link, **Runtime → Run all**.
